@@ -1,0 +1,17 @@
+{
+  "name": "2048-game",
+  "version": "1.0.0",
+  "description": "2048 game built with HTML, CSS, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for static site'",
+    "start": "npx serve ."
+  },
+  "keywords": ["2048", "game", "javascript"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
